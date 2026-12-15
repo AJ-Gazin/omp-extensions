@@ -1,0 +1,12 @@
+{
+	"name": "omp-extensions",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"check": "tsc --noEmit -p ."
+	},
+	"devDependencies": {
+		"@types/bun": "latest",
+		"typescript": "^5"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "ESNext",
+		"moduleResolution": "Bundler",
+		"strict": true,
+		"noEmit": true,
+		"skipLibCheck": true,
+		"allowImportingTsExtensions": true,
+		"jsx": "react-jsx",
+		"jsxImportSource": "@oh-my-pi/pi-tui",
+		"types": ["bun"],
+		"baseUrl": ".",
+		"paths": {
+			"@oh-my-pi/*": ["../../.bun/install/global/node_modules/@oh-my-pi/*"]
+		}
+	},
+	"include": ["*/**/*.ts", "*/**/*.tsx"]
+}
